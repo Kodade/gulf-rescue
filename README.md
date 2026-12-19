@@ -1,3 +1,5 @@
+![Gulf Rescue. A red and ivory rescue helicopter flies above a Gulf Coast marina as the storm clears.](assets/brand/repo-header.png)
+
 # Gulf Rescue
 
 Fly a rescue helicopter along a storm-battered Gulf Coast and bring stranded survivors home.
@@ -8,6 +10,8 @@ Fly a rescue helicopter along a storm-battered Gulf Coast and bring stranded sur
 > The starter scene and automated checks are ready. The features below describe upcoming milestones. There is no published build yet.
 
 A family waits on a roof between a water tower and a row of live oaks. Hold a hover in a crosswind, lower the basket and stop it swinging before it reaches the survivors.
+
+[Design guide](DESIGN.md) · [Hover School concept](assets/brand/hover-school.png) · [Social card](assets/brand/gulf-rescue-social.png)
 
 ## How a session plays
 
@@ -33,6 +37,8 @@ scripts/accept.sh
 ```
 
 `scripts/accept.sh` imports the project, runs a headless scene test and boots the main scene for a few frames. Test controls and packaging separately.
+
+Open the [instrument study](assets/brand/hover.html) locally in a browser. Scrub through a gust, a correction and a ten-second hold. The instruments replay sample data over a fixed chase illustration.
 
 ## First playable build
 

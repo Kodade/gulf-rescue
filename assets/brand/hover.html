@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gulf Rescue · Hover School</title>
+  <link rel="stylesheet" href="hover.css">
+  <script src="hover.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Gulf Rescue</h1>
+    <span>Hover School / Instrument study</span>
+  </header>
+  <figure>
+    <img src="pad-approach.png" alt="A red and white rescue helicopter hovers above a coastal training pad. Across the field a second pad sits near the breakwater.">
+    <svg viewBox="0 0 1280 720" aria-hidden="true">
+      <defs>
+        <linearGradient id="edge" x2="0" y2="1">
+          <stop stop-color="#021b34" stop-opacity=".85"/>
+          <stop offset=".29" stop-color="#021b34" stop-opacity="0"/>
+          <stop offset=".65" stop-color="#021b34" stop-opacity="0"/>
+          <stop offset="1" stop-color="#021b34" stop-opacity=".86"/>
+        </linearGradient>
+        <linearGradient id="corner" x2="1" y2="0">
+          <stop stop-color="#021b34" stop-opacity=".55"/>
+          <stop offset=".34" stop-color="#021b34" stop-opacity="0"/>
+          <stop offset=".67" stop-color="#021b34" stop-opacity="0"/>
+          <stop offset="1" stop-color="#021b34" stop-opacity=".36"/>
+        </linearGradient>
+      </defs>
+      <rect width="1280" height="720" fill="url(#edge)"/>
+      <rect width="1280" height="720" fill="url(#corner)"/>
+      <g transform="translate(40 39)">
+        <path d="M0 0H31L24 16H-7Z" fill="#ffcd46"/>
+        <path d="M38 0H48L41 16H31Z" fill="#f13b29"/>
+        <text x="62" y="14" class="cap">01   /   HOVER SCHOOL</text>
+        <text id="goal" y="59" class="goal">Hold over Pad A</text>
+        <path d="M0 84H256" stroke-width="12" stroke="#082540"/>
+        <path id="progress" stroke-width="8" stroke="#ffcd46"/>
+        <path id="divisions" stroke-width="3" stroke="#082540"/>
+        <text id="timer" x="274" y="90">6.4 / 10 s</text>
+      </g>
+      <g transform="translate(1240 41)" text-anchor="end">
+        <text class="cap" y="14">CROSSWIND</text>
+        <g id="arrow" transform="translate(-180 44)">
+          <path d="M0 0H47M36-10L47 0L36 10" fill="none" stroke="#ffcd46" stroke-width="4"/>
+        </g>
+        <text id="wind" y="57" class="number">08 KT</text>
+      </g>
+      <g transform="translate(1046 237)">
+        <path class="pin" d="M-18-43H18V-12L0 0L-18-12Z"/>
+        <text id="pad" y="-20" text-anchor="middle">B</text>
+      </g>
+      <g transform="translate(39 576)">
+        <path d="M0 0V104M0 0H19M0 13H8M0 26H13M0 39H8M0 52H19M0 65H8M0 78H13M0 91H8M0 104H19" stroke="#fff6dc" stroke-width="2"/>
+        <path id="needle" d="M-8 0L10-8V8Z" fill="#ffcd46"/>
+        <text x="36" y="18" class="cap">HEIGHT AGL</text>
+        <text id="alt" x="34" y="67" class="number">4.0 M</text>
+        <text x="36" y="99" id="vertical">↑ 0.1 M/S</text>
+      </g>
+      <g transform="translate(1145 580)">
+        <rect x="-91" y="-91" width="182" height="182" rx="14" fill="#041e36" fill-opacity=".88" stroke="#fff6dc" stroke-opacity=".45"/>
+        <path id="box" d="M-54-54H54V54H-54Z" stroke-width="2" fill="#6de5df" fill-opacity=".09"/>
+        <path d="M-82 0H82M0-82V82" stroke="#fff6dc" stroke-dasharray="3 5" stroke-opacity=".62"/>
+        <path d="M-19-26V26M19-26V26M-19 0H19" fill="none" stroke="#fff6dc" stroke-opacity=".2" stroke-width="9"/>
+        <path d="M-53-35V-53H-35M53-35V-53H35M-53 35V53H-35M53 35V53H35" stroke-width="4" stroke="#fff6dc" fill="none"/>
+        <g id="position">
+          <circle r="11" stroke="#082540" stroke-width="3" fill="#ffcd46"/>
+          <circle r="4" fill="#082540"/>
+        </g>
+        <g text-anchor="end" transform="translate(-114 1)">
+          <text class="cap" id="state" y="-26">ON STATION</text>
+          <text id="offset" class="number" y="21">0.2 M</text>
+          <text y="52" class="cap">PAD OFFSET</text>
+        </g>
+      </g>
+    </svg>
+  </figure>
+  <section aria-label="Instrument playback">
+    <div class="row">
+      <button id="play" type="button">Play from start</button>
+      <button id="pause" type="button" disabled>Pause</button>
+      <label for="time">Elapsed</label>
+      <output id="readout" for="time"></output>
+    </div>
+    <input id="time" type="range" min="0" step="1" value="0" max="1020">
+    <div class="row" id="frames">
+      <button id="steady" type="button">Steady hover</button>
+      <button id="gust" type="button">Off target</button>
+      <button id="correct" type="button">Corrected</button>
+      <button id="complete" type="button">Hold complete</button>
+    </div>
+    <p role="status"></p>
+    <footer>Fixed chase illustration · Sample telemetry at 60 Hz · No flight controls</footer>
+  </section>
+</main>
+</body>
+</html>
