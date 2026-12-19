@@ -1,6 +1,6 @@
 # Credits
 
-The starter scene uses original geometry and system or built-in fonts. No external art, music or sound packs are included.
+Hover School uses original aircraft and coast geometry generated in GDScript and Godot’s built-in font. No external art, music or sound packs are included.
 
 The [menu symbols](assets/icons/controls/) come from [Mud County](https://github.com/Kodade/mud-county/tree/a82fe3d/assets/icons/controls), © 2026 ContractorKeith, under the [MIT license](LICENSE). The white SVGs are unchanged. Mud County adapted them from [Rebound Reactor](https://github.com/Kodade/rebound-reactor/blob/a3d89ce/public/icons/controls.svg).
 
