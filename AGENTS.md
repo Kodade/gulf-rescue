@@ -17,6 +17,8 @@ scripts/accept.sh
 
 ## Architecture
 
+Use the [design guide](DESIGN.md) and [instrument study](assets/brand/hover.html) for visual reference. Keep the flight model independent of the study's sample data.
+
 `project.godot` boots `scenes/main.tscn`. Keep scene composition in `scenes/`, simulation math and rules in `scripts/` and headless tests in `tests/`. Use the physics tick for forces.
 
 Use a fixed physics tick for thrust, gravity, wind and drag. Represent the hoist as a damped pendulum with a changing cable length. Track rotor clearance separately from fuselage contact.
