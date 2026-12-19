@@ -8,7 +8,7 @@
 
 ![A helicopter above Pad A, with a yellow line leading to Pad B. The hover has held for 6.4 seconds under an eight-knot crosswind.](assets/brand/hover-school.png)
 
-Open the [instrument study](assets/brand/hover.html) locally. Choose **Play from start** or scrub to the gust. Watch the position dot leave the square, the timer reset and the target switch to Pad B after a full hold. The chase illustration stays fixed while the instruments replay sample data. The Godot scaffold still uses simple shapes. Follow the [build plan](docs/PLAN.md) for gameplay.
+Open the [instrument study](assets/brand/hover.html) locally. Choose **Play from start** or scrub to the gust. Watch the position dot leave the square, the timer reset and the target switch to Pad B after a full hold. The chase illustration stays fixed while the instruments replay sample data. The playable Godot scene uses original geometry and live instruments. Follow the [build plan](docs/PLAN.md) for gameplay.
 
 ### One flight, four questions
 
@@ -23,9 +23,9 @@ Label the destination pin with the pad letter alone. Pad B turns gold and the in
 
 ### Pad geometry and timing
 
-The [scaffold](scripts/study.gd) places the pads at x = −5 and +5, both at z = 0. A pad spans 3.6 units on each horizontal axis. Test each offset against ±1.8 inclusively. The displayed radial distance helps the pilot estimate drift. Use the square bounds for the actual inside test. Height is a separate check.
+The [flight model](scripts/flight.gd) places the pads at x = −5 and +5, both at z = 0. A pad spans 3.6 units on each horizontal axis. Test each offset against ±1.8 inclusively. The displayed radial distance helps the pilot estimate drift. Use the square bounds for the actual inside test. Height is a separate check.
 
-The study treats one unit as one metre and samples at 60 Hz. It illustrates an assisted hover near 4 m, a tolerance of ±0.5 m and an 8-knot crosswind rising briefly to 18 knots. A continuous hold takes 600 tick intervals. Crossing the edge resets the sample timer. These values and reset behavior are design proposals for playtesting. In M1, drive the instruments from the physics state and record the actual handling values alongside the test flight.
+The study treats one unit as one metre and samples at 60 Hz. It illustrates an assisted hover near 4 m, a tolerance of ±0.5 m and an 8-knot crosswind rising briefly to 18 knots. A continuous hold takes 600 tick intervals. Crossing the edge resets the sample timer. M1 uses steady wind throughout. See the [test flight](docs/PLAN.md#assisted-flight-test) for the measured handling and reset rules.
 
 ## Flight and rescue
 

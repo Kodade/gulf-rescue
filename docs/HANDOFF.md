@@ -6,11 +6,9 @@ Open this repository as its own project in T3 Code. Select Astra 6.3 in a fresh 
 Orchestrate Gulf Rescue in Kodade/gulf-rescue. Work only in this checkout.
 Read AGENTS.md, README.md, DESIGN.md, docs/PLAN.md and the current GitHub issues.
 Verify the branch and run scripts/accept.sh before editing. Use the standard Godot 4.8 editor.
-Start with the first unfinished milestone. At handoff it is M1, Hover school.
+Verify milestone status against the current issues. M1 Hover School is playable from source.
 
-Lift off, hold a marked hover for ten seconds, translate through a steady crosswind and land on the second pad. Record assisted handling.
-
-Open assets/brand/hover.html locally to inspect the instruments. The scaffold checks a square pad with half-width 1.8 on each horizontal axis. Keep height and rotor clearance separate. Drive the hold timer and position display from physics. Treat the sample wind, height limits and timer reset as proposals to test.
+Use the assisted flight test in docs/PLAN.md to reproduce the Pad A hover and Pad B landing. The live model uses a square pad with half-width 1.8 m, a 3.5–4.5 m height band and a steady 8-knot crosswind. Keep rotor and ground contact separate. The browser instrument study in assets/brand/hover.html replays illustrative data.
 
 Compare calm hover with a steady gust. Record drift, altitude and landing speed. Test rotor clearance, ground contact and a clean restart.
 

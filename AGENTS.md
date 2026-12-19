@@ -1,6 +1,6 @@
 # Gulf Rescue
 
-Fly a rescue helicopter along a storm-battered Gulf Coast and bring stranded survivors home. M0 is the runnable scaffold. Start with [the handoff](docs/HANDOFF.md) and verify the [milestone plan](docs/PLAN.md) against current issues and source.
+Fly a rescue helicopter along a storm-battered Gulf Coast and bring stranded survivors home. M1 Hover School is playable from source. Start with [the handoff](docs/HANDOFF.md) and verify the [milestone plan](docs/PLAN.md) against current issues and source.
 
 ## Local workflow
 
@@ -13,7 +13,7 @@ godot --path .
 scripts/accept.sh
 ```
 
-`scripts/accept.sh` imports the project, runs a headless scene test and boots the main scene for a few frames. Test controls and packaging separately.
+`scripts/accept.sh` imports the project, checks flight rules and a headless keyboard flight and boots the main scene for a few frames. Test controls and packaging separately.
 
 ## Architecture
 
